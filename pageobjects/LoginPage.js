@@ -11,9 +11,8 @@ class LoginPage extends BasePage {
     }
 
     async goTo() {
-        // await this.page.goto("https://www.saucedemo.com")
-        await this.page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
-        // await expect(this.loginLogo).toHaveText('Swag Labs')
+        await this.page.goto("https://www.saucedemo.com")
+        await expect(this.loginLogo).toHaveText('Swag Labs')
     }
 
     async validLogin(username, password) {

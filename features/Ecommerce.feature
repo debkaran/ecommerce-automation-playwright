@@ -9,8 +9,7 @@ Feature: Ecommerce Application Login
 
         Examples:
             | username      | password     |
-            # | standard_user | secret_sauce |
-            | Admin | admin123 |
+            | standard_user | secret_sauce |
 
     Scenario Outline: Search the product to buy from Swag Labs
         And User searches and clicks on the "<product name>" product to buy

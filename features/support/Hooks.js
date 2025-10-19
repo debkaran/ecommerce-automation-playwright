@@ -1,10 +1,12 @@
-const { AfterAll, BeforeAll, BeforeStep, AfterStep, context } = require("@cucumber/cucumber");
+const { AfterAll, BeforeAll, BeforeStep, AfterStep, setDefaultTimeout } = require("@cucumber/cucumber");
 const { POManager } = require('../../pageobjects/POManager');
 const { chromium, webkit, firefox } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
 let page;
+
+setDefaultTimeout(120 * 1000); // 2 minutes
 const screenshotDir = path.join(__dirname, '../../screenshots');
 
 function clearScreenshotDir() {
